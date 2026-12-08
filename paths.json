@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/pkumargaddam/taste-your-coffee/language-masters/en:/",
+    "/content/pkumargaddam/taste-your-coffee/language-masters/en/:/en/",
+    "/content/pkumargaddam/taste-your-coffee/configuration:/.helix/config.json",
+    "/content/pkumargaddam/taste-your-coffee/metadata:/metadata.json",
+    "/content/pkumargaddam/taste-your-coffee/redirects:/redirects.json",
+    "/content/pkumargaddam/taste-your-coffee/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/pkumargaddam/taste-your-coffee/",
+    "/content/dam/pkumargaddam/taste-your-coffee/"
   ]
 }
